@@ -1,0 +1,45 @@
+2026-04-20 15:59:37 [INFO] tests.test_weather_api: Starting test: fetch and export weather conditions from /docs/weather_conditions.xml
+2026-04-20 15:59:37 [INFO] utils.api_client: --- Request ---
+2026-04-20 15:59:37 [INFO] utils.api_client: Method: GET
+2026-04-20 15:59:37 [INFO] utils.api_client: URL: https://www.weatherapi.com/docs/weather_conditions.xml
+2026-04-20 15:59:37 [INFO] utils.api_client: --- Response ---
+2026-04-20 15:59:37 [INFO] utils.api_client: Status Code: 200
+2026-04-20 15:59:37 [INFO] utils.api_client: Response Time: 0.332985s
+2026-04-20 15:59:37 [INFO] utils.api_client: Body: <DATA>
+
+	<ROW>
+		<code>1000</code>
+		<day>Sunny</day>
+		<night>Clear</night>
+		<icon>113</icon>
+	</ROW>
+
+	<ROW>
+		<code>1003</code>
+		<day>Partly cloudy</day>
+		<night>Partly cloudy</night>
+		<icon>116</icon>
+	</ROW>
+
+	<ROW>
+		<code>1006</code>
+		<day>Cloudy</day>
+		<night>Cloudy</night>
+		<icon>119</icon>
+	</ROW>
+
+	<ROW>
+		<code>1009</code>
+		<day>Overcast</day>
+		<night>Overcast</night>
+		<icon>122</icon>
+	</ROW>
+
+	<ROW>
+		<code>1030</code>
+		<day>Mist</day>
+		<night>Mist</night>
+		<icon>143</...
+2026-04-20 15:59:37 [INFO] utils.api_client: ----------------
+2026-04-20 15:59:37 [INFO] utils.excel_writer: Successfully saved data to Excel: C:\Cloud Folder\Desktop\AI Framework\apiframewrok\tests\..\data\weather_conditions.xlsx
+2026-04-20 15:59:37 [INFO] tests.test_weather_api: Test completed successfully.

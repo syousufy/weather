@@ -1,0 +1,6 @@
+{
+    "weather_api": {
+        "endpoint": "/docs/weather_conditions.xml",
+        "description": "API endpoint containing standard weather conditions"
+    }
+}
